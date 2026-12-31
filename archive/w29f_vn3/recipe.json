@@ -1,0 +1,12 @@
+{
+  "run_name": "wave30_tierlist_01",
+  "purpose": "100%-pure Highest-Elo Combined-Model (w29f_1000 + ValueNetV3) 546-bird tier list corpus (32,768 mirror games = 65,536 seat-games + ValueNetV3 Stage 0 & R2 neural valuation)",
+  "seed_start": 259000000,
+  "seed_end": 260000000,
+  "games": 32768,
+  "actor_path": ".local/cloud_runs/wave29_frontier_01/ckpt_0001000.safetensors",
+  "actor_sha256": "8e74ecd4a9c526def61f99c10f6886f03b9970f00a4d2a9aab406f07d50ae03e",
+  "value_path": ".local/cloud_runs/phase2a_v3/model/ValueNetV1.safetensors",
+  "value_sha256": "aab0af7d104e0f7a1b2b587f1db653001c6161dc6073d47f7c58a526e4ebef14",
+  "rules_version": "oceania-steam-v13-ravens-r2"
+}

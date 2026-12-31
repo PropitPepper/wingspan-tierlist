@@ -1,0 +1,17 @@
+{
+  "run_name": "wave34_v15_local_mps_tierlist_condor_554m_s60_vn3_9m_561m",
+  "purpose": "Local Mac MPS 32,768-game (65,536 seat-game) Condor Direct (554M step_0000060 / v15.34.1003) + ValueNetV3-9M-245k-ep2 546-bird tier list corpus + ValueNetV3-9M Stage 0 & R2 neural valuation",
+  "seed_start": 561000000,
+  "seed_end": 561032768,
+  "games": 32768,
+  "chunk_games": 512,
+  "actor_label": "Condor Direct (v15.34.1003 · 554M step_0000060, 8.38M Decoupled-V3)",
+  "actor_path": "models/champions/89dd914669f5c752f89e227a185826e1daaa280710a9c65c05e5cf6827e6923d.safetensors",
+  "actor_sha256": "89dd914669f5c752f89e227a185826e1daaa280710a9c65c05e5cf6827e6923d",
+  "value_label": "ValueNetV3-9M-245k-ep2",
+  "value_path": "models/champions/5d55c506593c63151adca50503ca5591e1728ba4e935484cea2ee8adf9b183c1-ceafeb73d483e009a8af0d0c037b1bc4049c6f9d3bc50cac9b483c4fd047afa5.safetensors",
+  "value_sha256": "5d55c506593c63151adca50503ca5591e1728ba4e935484cea2ee8adf9b183c1",
+  "rules_version": "oceania-steam-v15-ravens-r2",
+  "verified_strength": "+18.68 Elo Direct-K0 (103.81 avg vs W30 in 556M) · Next-Gen Champion v15.34.1003",
+  "date": "2026-12-31"
+}
